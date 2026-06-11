@@ -1,0 +1,23 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "echo \"Agent session started in workspace $(pwd)\""
+      }
+    ],
+    "PreToolUse": [
+      {
+        "type": "command",
+        "command": "echo \"PreToolUse: verifying tool invocation\""
+      }
+    ],
+    "PostToolUse": [
+      {
+        "type": "command",
+        "command": "npx prettier --write \"$TOOL_INPUT_FILE_PATH\"",
+        "timeout": 20
+      }
+    ]
+  }
+}

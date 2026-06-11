@@ -1,0 +1,12 @@
+{
+  "name": "medium-agent-sample",
+  "description": "Sample VS Code agent customization plugin bundling agents, skills, hooks, and MCP server configuration.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Medium Sample"
+  },
+  "agents": ".github/agents",
+  "skills": ".github/skills",
+  "hooks": ".github/hooks/workspace-hooks.json",
+  "mcpServers": ".github/mcp/github-copilot.json"
+}

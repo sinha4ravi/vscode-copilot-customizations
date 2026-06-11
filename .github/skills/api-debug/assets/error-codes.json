@@ -1,0 +1,9 @@
+{
+  "400": "Bad Request - the request was malformed or missing required fields",
+  "401": "Unauthorized - authentication failed or token missing",
+  "403": "Forbidden - the caller does not have permission",
+  "404": "Not Found - the endpoint or resource does not exist",
+  "500": "Internal Server Error - unexpected failure on the server",
+  "502": "Bad Gateway - upstream service returned an invalid response",
+  "503": "Service Unavailable - the service is temporarily down"
+}
